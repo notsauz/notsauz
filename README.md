@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://notsauz.github.io/notsauz/"><strong>Portfolio web</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/notsauz?tab=repositories">Proyectos</a> &nbsp;·&nbsp;
   <a href="https://github.com/notsauz/web-zapatillas">Proyecto de fin de ciclo</a> &nbsp;·&nbsp;
   <a href="https://github.com/notsauz?tab=overview">Actividad en GitHub</a>
