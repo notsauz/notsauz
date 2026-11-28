@@ -9,6 +9,8 @@
   <a href="https://github.com/notsauz?tab=overview">Actividad en GitHub</a>
 </p>
 
+<p align="center"><a href="https://github.com/notsauz/notsauz/actions/workflows/portfolio.yml"><img src="https://github.com/notsauz/notsauz/actions/workflows/portfolio.yml/badge.svg?branch=main" alt="Comprobaciones del portfolio"></a></p>
+
 ## Sobre mí
 
 Soy Hugo, con formación en **Desarrollo de Aplicaciones Web (DAW)** y **Sistemas Microinformáticos y Redes (SMR)**. Me interesa combinar el desarrollo de software con la resolución de problemas informáticos.
